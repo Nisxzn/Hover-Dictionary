@@ -30,4 +30,4 @@ To test out the extension locally or install the latest release, please download
 
 ## 📄 License
 
-This project is licensed under the terms of the MIT license.
+This project is licensed under the terms of the GPL license.
