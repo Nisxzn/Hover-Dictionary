@@ -23,7 +23,6 @@ To test out the extension locally or install the latest release, please download
 
 ## 🤝 Connect
 
-- [GitHub](https://github.com/nisxzn)
 - [LinkedIn](https://www.linkedin.com/in/nithishparameswaran)
 - [Email](mailto:nithishparameswaran2005@gmail.com)
 - [Instagram](https://instagram.com/_nisxzn_)
