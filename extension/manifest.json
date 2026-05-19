@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Hover Dictionary",
+  "version": "1.0.0",
+  "description": "Understand words without leaving your flow. Hold ALT and hover over any word.",
+  "author": "nisxzn",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_title": "Hover Dictionary"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ],
+  "icons": {
+    "128": "icon.png"
+  }
+}
